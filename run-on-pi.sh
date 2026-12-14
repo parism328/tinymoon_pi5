@@ -55,7 +55,7 @@ set -euo pipefail
 umask 077
 cd "$HOME/$1"
 python3 scripts/verify_assets.py "$2"
-tag=$(cat requirements.txt setup.sh | sha256sum | cut -c 1-16)
+tag=$(cat requirements.txt setup.sh | python3 -c 'import hashlib, sys; print(hashlib.sha256(sys.stdin.buffer.read()).hexdigest()[:16])')
 version=$(python3 -c 'import sys; print("%d.%d"%sys.version_info[:2])')
 env="$HOME/.cache/tinymoon-pi5/$version-$tag"
 if [[ ! -x "$env/bin/python" ]]; then

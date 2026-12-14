@@ -14,9 +14,25 @@ def bundle_names(model):
     ]
     if model in ("all", "lunarloc"):
         files.extend(["models/lunarloc_pi_v2/run_pi.py", "data/pi/lunarloc_small.csv"])
-        code = ROOT / "models/lunarloc_pi_v2/lunarloc"
-        files.extend(str(p.relative_to(ROOT)) for p in sorted(code.rglob("*"))
-                     if p.is_file() and (p.suffix == ".py" or p.name == "LICENSE"))
+        # Keep the transfer explicit so new local Python files are never copied.
+        files.extend("models/lunarloc_pi_v2/lunarloc/" + name for name in [
+            "LICENSE",
+            "lunarloc/__init__.py",
+            "lunarloc/constants.py",
+            "lunarloc/evaluation/__init__.py",
+            "lunarloc/evaluation/evaluate.py",
+            "lunarloc/evaluation/metrics.py",
+            "lunarloc/models/__init__.py",
+            "lunarloc/models/_ccvpe.py",
+            "lunarloc/models/build.py",
+            "lunarloc/models/ccvpe_eq.py",
+            "third_party/CCVPE/LICENSE",
+            "third_party/CCVPE/efficientnet_pytorch/LICENSE",
+            "third_party/CCVPE/efficientnet_pytorch/__init__.py",
+            "third_party/CCVPE/efficientnet_pytorch/model.py",
+            "third_party/CCVPE/efficientnet_pytorch/utils.py",
+            "third_party/CCVPE/models.py",
+        ])
     return files
 
 
