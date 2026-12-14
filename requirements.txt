@@ -1,0 +1,7 @@
+# Inference dependencies. setup.sh separately selects the PyTorch CPU wheel index on Linux.
+torch==2.8.0
+torchvision==0.23.0
+numpy==2.5.5 ; python_version >= "3.12"
+numpy==2.2.6 ; python_version < "3.12"
+pillow==13.0.0
+matplotlib==3.11.2

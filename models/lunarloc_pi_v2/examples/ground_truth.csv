@@ -1,0 +1,6 @@
+example,pano,map,east_m,north_m,heading_deg,xview_id
+0,0_pano.png,0_map.png,-268.27,-62.44,317.41,00002.png
+1,1_pano.png,1_map.png,134.92,207.52,93.21,01314.png
+2,2_pano.png,2_map.png,-22.76,-81.55,18.99,04599.png
+3,3_pano.png,3_map.png,-74.39,69.13,327.75,06084.png
+4,4_pano.png,4_map.png,253.6,280.68,42.59,08415.png
