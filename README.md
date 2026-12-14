@@ -173,6 +173,8 @@ The terminal prints the new folder name. Local runs use `runs/<UTC-timestamp>-<i
 | `summary.json` | CPU settings, software versions, input hashes, memory, optional Pi thermal readings, aggregate metrics and reference checks |
 | `calls.csv` | LunarLoc only. Warm-up labeled separately from the five timed calls per example |
 
+See [complete example outputs from a Mac](examples/mac_check/README.md) for all four models, including individual LunarLoc calls. These files are separate from the Pi measurements.
+
 A successful default run prints `Reference check passed.` for each model. WARG checks the distance from the packaged laptop prediction. LunarLoc checks the distance and wrapped heading difference from the recorded Pi predictions. Our checks use 1 mm for position and 0.1° for heading. Timings depend on the machine and are not pass criteria. See the [data guide](data/README.md) for field definitions, [x86 references](data/laptop/) and [original Linux protocols](protocols/README.md).
 
 ### Check the submission without running inference
@@ -209,7 +211,7 @@ The WARG exports require camera calibration, depth, pose and other tensors in ad
 | No matching PyTorch wheel | Confirm `uname -m` and `python3 --version`. Use a 64-bit OS and a supported Python. On Mac, use native arm64 Terminal. |
 | Python cannot create the environment | On the Pi install `python3-venv`. If setup stopped during an install, rerun `bash setup.sh`. |
 | SSH cannot find the board | Check the username, network and host address. Try `ssh user@ip-address` directly. Use the Pi's IP if `.local` resolution fails. |
-| The terminal stays on “Pair 1” | A full WARG forward pass can take over 40 seconds. For a short check run `bash run.sh all --smoke`. |
+| The terminal stays on “Pair 1” | A full WARG forward pass can take over 40 seconds. For a short check, run `bash run.sh all --smoke`. |
 | The process is killed | Check `free -h`, close other high-memory programs and run one model at a time. |
 | A checksum or reference fails | Check that the complete folder was copied. Verify the assets and PyTorch versions, keep each student with its own inputs and inspect the saved predictions. |
 | No temperature or throttle reading | The runner leaves unavailable readings empty. The Pi uses `vcgencmd` when present. |

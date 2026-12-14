@@ -1,0 +1,49 @@
+{
+  "model": "lunarloc",
+  "started_utc": "2026-12-14T04:04:34.052439+00:00",
+  "board": null,
+  "architecture": "arm64",
+  "system": "Darwin",
+  "kernel": "23.5.0",
+  "python": "3.13.1",
+  "torch": "2.8.0",
+  "device": "cpu",
+  "dtype": "float32",
+  "threads": 4,
+  "available_ram_bytes": null,
+  "before": {
+    "temperature_c": null,
+    "throttled": null
+  },
+  "sha256": {
+    "models/lunarloc_pi_v2/examples/0_map.png": "6024f3b2d03bdb8ee919cb6b4b8f6994b463eb7aad3c2f68f468e4b980527f61",
+    "models/lunarloc_pi_v2/examples/0_pano.png": "d5fe7dea38d347e241ba4904ada6c5bd0144cb85509a2eb5303584117806a54c",
+    "models/lunarloc_pi_v2/examples/1_map.png": "6ff3e65cdb0d7d226206c974061ea357a4684014f88157e59cb7c04566500990",
+    "models/lunarloc_pi_v2/examples/1_pano.png": "3770ca5f1c3e1543a4be4d22ceeb462bdc752ace033c59403739e6524102ec69",
+    "models/lunarloc_pi_v2/examples/2_map.png": "b871ea5b447198dec313933d7bfd07c6af59999f84b6a9008fb0e061e2bb3488",
+    "models/lunarloc_pi_v2/examples/2_pano.png": "b79401a1a2be59f1f5d1d367a95d3d464f40d9206fdbdf17382be3e5449cd1c8",
+    "models/lunarloc_pi_v2/examples/3_map.png": "330e70739d8142244bbf1dee7b457c26469d304806cdf3975539aac4afa4ae5d",
+    "models/lunarloc_pi_v2/examples/3_pano.png": "2e1b159cb76035c362d9f9952b7906902345b763ce3f9654f83df80b913d0c90",
+    "models/lunarloc_pi_v2/examples/4_map.png": "02257786e1709d8afb4fea4a935cf16fe0a1cb6f70e124be1a75e8e911ad2cdd",
+    "models/lunarloc_pi_v2/examples/4_pano.png": "feaa9c22692600a4e9195a34146c7c535bad3e22b81629aa7a343c986b35ab3d",
+    "models/lunarloc_pi_v2/examples/ground_truth.csv": "bd5c4ea808577c51e352f68ba9787fcc22e3275f3f446e084655d9bb9ac72e6e",
+    "models/lunarloc_pi_v2/models/small/best.pt": "7dfe477477c30ff70a3d101775bccbc566f46c99022b68de1f2e7318fae824d3"
+  },
+  "load_s": 0.2621015829499811,
+  "examples": 5,
+  "repeats_per_example": 5,
+  "map_encode_mean_ms": 522.5389081984758,
+  "localize_mean_ms": 312.96639828709885,
+  "median_position_error_m": 10.604121840114818,
+  "median_heading_error_deg": 2.292008466617233,
+  "max_position_delta_vs_pi_m": 0.0,
+  "max_heading_delta_vs_pi_deg": 1.4930076645214285e-05,
+  "reference_check_passed": true,
+  "peak_rss_bytes": 2059894784,
+  "rss_source": "ru_maxrss",
+  "after": {
+    "temperature_c": null,
+    "throttled": null
+  },
+  "finished_utc": "2026-12-14T04:04:47.348551+00:00"
+}

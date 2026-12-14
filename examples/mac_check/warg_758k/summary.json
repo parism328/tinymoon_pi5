@@ -1,0 +1,40 @@
+{
+  "model": "warg_758k",
+  "started_utc": "2026-12-14T04:03:18.969953+00:00",
+  "board": null,
+  "architecture": "arm64",
+  "system": "Darwin",
+  "kernel": "23.5.0",
+  "python": "3.13.1",
+  "torch": "2.8.0",
+  "device": "cpu",
+  "dtype": "float32",
+  "threads": 4,
+  "available_ram_bytes": null,
+  "before": {
+    "temperature_c": null,
+    "throttled": null
+  },
+  "sha256": {
+    "models/warg_758k/paires.pt": "716db5b8efdba9c1db275f9db389c47d85aa53dd2395f6e97f29998dccd76022",
+    "models/warg_758k/tinymoon.pt": "ca66495273615f84e9a74aca95b752b06e59e51e92808f223bf3c2e8d3e164be"
+  },
+  "load_s": 0.07662858301773667,
+  "pairs": 2,
+  "first_ms": 11553.469125006814,
+  "latencies_ms": [
+    11553.469125006814,
+    11040.293125028256
+  ],
+  "p50_excluding_first_ms": 11040.293125028256,
+  "max_pose_difference_m": 0.0,
+  "reference_check_passed": true,
+  "median_ground_truth_error_m": 0.2484927624464035,
+  "peak_rss_bytes": 2326036480,
+  "rss_source": "ru_maxrss",
+  "after": {
+    "temperature_c": null,
+    "throttled": null
+  },
+  "finished_utc": "2026-12-14T04:03:41.698700+00:00"
+}
