@@ -1,0 +1,3 @@
+run,pair_order,moon8_pair_index,latency_ms,ground_truth_error_m,run_max_reference_delta_m,run_load_s,run_peak_rss_bytes,run_available_ram_bytes,threads,torch,machine
+1,1,,10714.402601995971,,0.0,0.0787441770080477,1395019776,31527952384,4,2.8.0+cu128,x86_64
+1,2,,9896.834939019755,,0.0,0.0787441770080477,1395019776,31527952384,4,2.8.0+cu128,x86_64

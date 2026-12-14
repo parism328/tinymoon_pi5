@@ -1,0 +1,10 @@
+*.pt binary
+*.png binary
+*.jpeg binary
+*.jpg binary
+*.command text eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.csv -text
+data/original/** -text

@@ -1,0 +1,21 @@
+{
+  "machine": "x86_64",
+  "cpu_architecture": "x86_64",
+  "pytorch": "2.8.0+cu128",
+  "threads": 4,
+  "pairs": 2,
+  "format": "TorchScript FP32, preprocessed inputs",
+  "image_px": 1024,
+  "grid": 256,
+  "block": 2048,
+  "available_ram_bytes": 31527952384,
+  "peak_ram_bytes": 1395019776,
+  "load_s": 0.0787441770080477,
+  "first_ms": 10714.402601995971,
+  "p50_ms": 9896.834939019755,
+  "max_pose_difference_m": 0.0,
+  "latencies_ms": [
+    10714.402601995971,
+    9896.834939019755
+  ]
+}

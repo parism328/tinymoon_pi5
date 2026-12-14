@@ -1,0 +1,82 @@
+{
+  "model": "LunarLoc v2 small",
+  "board": "Raspberry Pi 5 Model B Rev 1.1",
+  "architecture": "aarch64",
+  "python": "3.13.5",
+  "torch": "2.8.0+cpu",
+  "threads": 4,
+  "timing_repeats_per_example": 5,
+  "temperature_before": "temp=49.4'C",
+  "throttled_before": "throttled=0x0",
+  "checkpoint_sha256": "f7f23621878e7decf0c7146c0c0863c5fcfa5521e4c86142f8b0a28f68a33709",
+  "peak_process_rss_MiB": 918.921875,
+  "temperature_after": "temp=71.9'C",
+  "throttled_after": "throttled=0x0",
+  "rows": [
+    {
+      "example": 0,
+      "pred_east_m": -266.25,
+      "pred_north_m": -53.75,
+      "pred_heading_deg": 315.11800646345944,
+      "gt_east_m": -268.27,
+      "gt_north_m": -62.44,
+      "gt_heading_deg": 317.41,
+      "position_error_m": 8.921687060192141,
+      "heading_error_deg": 2.2919935365405877,
+      "map_encode_ms": 2520.310032999987,
+      "localize_ms": 1402.2480732000076
+    },
+    {
+      "example": 1,
+      "pred_east_m": 148.75,
+      "pred_north_m": 201.25,
+      "pred_heading_deg": 95.33799451749339,
+      "gt_east_m": 134.92,
+      "gt_north_m": 207.52,
+      "gt_heading_deg": 93.21,
+      "position_error_m": 15.184920151255339,
+      "heading_error_deg": 2.1279945174933914,
+      "map_encode_ms": 2497.643483000047,
+      "localize_ms": 1396.9640123999852
+    },
+    {
+      "example": 2,
+      "pred_east_m": -13.75,
+      "pred_north_m": -76.25,
+      "pred_heading_deg": 12.573830885458804,
+      "gt_east_m": -22.76,
+      "gt_north_m": -81.55,
+      "gt_heading_deg": 18.99,
+      "position_error_m": 10.453233949357491,
+      "heading_error_deg": 6.416169114541191,
+      "map_encode_ms": 2502.0364549995975,
+      "localize_ms": 1397.9337829999167
+    },
+    {
+      "example": 3,
+      "pred_east_m": -68.75,
+      "pred_north_m": 56.25,
+      "pred_heading_deg": 327.24796418397136,
+      "gt_east_m": -74.39,
+      "gt_north_m": 69.13,
+      "gt_heading_deg": 327.75,
+      "position_error_m": 14.060725443589313,
+      "heading_error_deg": 0.5020358160286378,
+      "map_encode_ms": 2497.282176999761,
+      "localize_ms": 1401.7930023999725
+    },
+    {
+      "example": 4,
+      "pred_east_m": 248.75,
+      "pred_north_m": 271.25,
+      "pred_heading_deg": 35.604882188650954,
+      "gt_east_m": 253.6,
+      "gt_north_m": 280.68,
+      "gt_heading_deg": 42.59,
+      "position_error_m": 10.604121840114818,
+      "heading_error_deg": 6.985117811349056,
+      "map_encode_ms": 2501.0248619996673,
+      "localize_ms": 1397.5450899999487
+    }
+  ]
+}

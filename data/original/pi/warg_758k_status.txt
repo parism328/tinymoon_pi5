@@ -1,0 +1,5 @@
+run_finished_utc=2026-12-03T02:22:24Z
+temp=58.2'C
+throttled=0x0
+aarch64
+Python 3.13.5
